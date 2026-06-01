@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Ayush Bhatt",
+    "email": "ayush@gmail.com",
+    "phone": "9876543210",
+    "team": "Technical",
+    "role": "Volunteer"
+  },
+  {
+    "name": "Priya Sharma",
+    "email": "priya@gmail.com",
+    "phone": "9876543211",
+    "team": "Hospitality",
+    "role": "Coordinator"
+  },
+  {
+    "name": "Rahul Verma",
+    "email": "rahul@gmail.com",
+    "phone": "9876543212",
+    "team": "Logistics",
+    "role": "Volunteer"
+  },
+  {
+    "name": "Sneha Patel",
+    "email": "sneha@gmail.com",
+    "phone": "9876543213",
+    "team": "Media",
+    "role": "Lead"
+  },
+  {
+    "name": "Arjun Mehta",
+    "email": "arjun@gmail.com",
+    "phone": "9876543214",
+    "team": "Technical",
+    "role": "Volunteer"
+  },
+  {
+    "name": "Aarav Patel",
+    "email": "aarav@gmail.com",
+    "phone": "9876543215",
+    "team": "Hospitality",
+    "role": "Volunteer"
+  },
+  {
+    "name": "Aditya Singh",
+    "email": "aditya@gmail.com",
+    "phone": "9876543216",
+    "team": "Logistics",
+    "role": "Volunteer"
+  },
+  {
+    "name": "aman Patel",
+    "email": "aarav@gmail.com",
+    "phone": "9876543215",
+    "team": "Hospitality",
+    "role": "Volunteer"
+  },
+  {
+    "name": "aditi Singh",
+    "email": "aditya@gmail.com",
+    "phone": "9876543216",
+    "team": "Logistics",
+    "role": "Volunteer"
+  },
+  {
+    "name": "akash bhatt",
+    "email": "akash@gmail.com",
+    "phone": "9876543216",
+    "team": "Logistics",
+    "role": "Volunteer"
+  },
+  {
+    "name": "Ritika bhatt",
+    "email": "akash@gmail.com",
+    "phone": "9876543216",
+    "team": "Logistics",
+    "role": "Volunteer"
+  },
+  {
+    "name": "HITESH bhatt",
+    "email": "akash@gmail.com",
+    "phone": "9876543216",
+    "team": "Logistics",
+    "role": "Volunteer"
+  }
+]
